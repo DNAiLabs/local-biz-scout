@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env*.local
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+# local dev database (file adapter)
+data/db.json
+legacy/__pycache__
+*.tsbuildinfo

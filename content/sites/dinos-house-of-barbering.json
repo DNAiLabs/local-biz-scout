@@ -1,0 +1,332 @@
+{
+  "slug": "dinos-house-of-barbering",
+  "leadId": "dinos-house-of-barbering",
+  "industry": "barber",
+  "businessName": "Dino's House of Barbering",
+  "tagline": "Classic cuts, clean fades and hot towel shaves. A Canoga Park barbershop for over 20 years.",
+  "about": "For more than 20 years, Dino's House of Barbering has been the neighborhood shop on Owensmouth Ave. Regulars come back for honest prices, sharp fades and a barber who remembers how you like it. Bring the kids too: first haircuts are a specialty here.",
+  "phone": "(818) 992-9649",
+  "address": "7243 Owensmouth Ave, Canoga Park, CA 91303",
+  "accentColor": "#c8a45d",
+  "heroImage": "/img/hero-barber.jpg",
+  "timezone": "America/Los_Angeles",
+  "hours": {
+    "mon": null,
+    "tue": {
+      "start": "09:00",
+      "end": "18:00"
+    },
+    "wed": {
+      "start": "09:00",
+      "end": "18:00"
+    },
+    "thu": {
+      "start": "09:00",
+      "end": "18:00"
+    },
+    "fri": {
+      "start": "09:00",
+      "end": "18:00"
+    },
+    "sat": {
+      "start": "08:30",
+      "end": "17:00"
+    },
+    "sun": null
+  },
+  "services": [
+    {
+      "id": "svc-1",
+      "name": "Men's Haircut",
+      "price": "$25",
+      "priceIsSample": true,
+      "photo": "/img/svc-classic.jpg",
+      "description": "Classic or modern, finished with a hot towel.",
+      "duration": "30 min"
+    },
+    {
+      "id": "svc-2",
+      "name": "Fade & Line-up",
+      "price": "$30",
+      "priceIsSample": true,
+      "photo": "/img/svc-fade.jpg",
+      "description": "Skin, low, mid or high fade with a crisp line-up.",
+      "duration": "40 min"
+    },
+    {
+      "id": "svc-3",
+      "name": "Kids' Cut",
+      "price": "$20",
+      "priceIsSample": true,
+      "photo": "/img/svc-kids.jpg",
+      "description": "Patient, fun cuts for kids, including babies' first haircuts.",
+      "duration": "25 min"
+    },
+    {
+      "id": "svc-4",
+      "name": "Haircut & Shave",
+      "price": "$40",
+      "priceIsSample": true,
+      "photo": "/img/svc-beard.jpg",
+      "description": "Full haircut plus a straight razor shave.",
+      "duration": "50 min"
+    },
+    {
+      "id": "svc-5",
+      "name": "Hot Towel Shave",
+      "price": "$25",
+      "priceIsSample": true,
+      "description": "Old-school straight razor shave with hot towels.",
+      "duration": "30 min"
+    },
+    {
+      "id": "svc-6",
+      "name": "Beard Trim",
+      "price": "$15",
+      "priceIsSample": true,
+      "description": "Shape-up and line-up for any beard.",
+      "duration": "15 min"
+    },
+    {
+      "id": "svc-7",
+      "name": "Head Shave",
+      "price": "$25",
+      "priceIsSample": true,
+      "description": "Smooth razor head shave with hot towel finish.",
+      "duration": "30 min"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "url": "/img/svc-fade.jpg",
+      "caption": "Skin fade",
+      "source": "shop",
+      "status": "approved",
+      "isSample": true,
+      "addedAt": "2026-12-16T05:30:00.000Z"
+    },
+    {
+      "id": "gal-2",
+      "url": "/img/hero-barber.jpg",
+      "caption": "Inside the shop",
+      "source": "shop",
+      "status": "approved",
+      "isSample": true,
+      "addedAt": "2026-12-16T05:30:00.000Z"
+    },
+    {
+      "id": "gal-3",
+      "url": "/img/gal-1.jpg",
+      "caption": "Textured crop",
+      "source": "shop",
+      "status": "approved",
+      "isSample": true,
+      "addedAt": "2026-12-16T05:30:00.000Z"
+    },
+    {
+      "id": "gal-4",
+      "url": "/img/svc-classic.jpg",
+      "caption": "Classic side part",
+      "source": "shop",
+      "status": "approved",
+      "isSample": true,
+      "addedAt": "2026-12-16T05:30:00.000Z"
+    },
+    {
+      "id": "gal-5",
+      "url": "/img/svc-beard.jpg",
+      "caption": "Razor line-up",
+      "source": "shop",
+      "status": "approved",
+      "isSample": true,
+      "addedAt": "2026-12-16T05:30:00.000Z"
+    },
+    {
+      "id": "gal-6",
+      "url": "/img/svc-kids.jpg",
+      "caption": "Kids' cut",
+      "source": "shop",
+      "status": "approved",
+      "isSample": true,
+      "addedAt": "2026-12-16T05:30:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-s1",
+      "author": "Sample review",
+      "rating": 5,
+      "text": "Sample: Fair prices and a cut that looks great every time. My go-to shop for years.",
+      "source": "sample",
+      "status": "approved"
+    },
+    {
+      "id": "rev-s2",
+      "author": "Sample review",
+      "rating": 5,
+      "text": "Sample: Took my son for his first haircut. Super patient and friendly.",
+      "source": "sample",
+      "status": "approved"
+    },
+    {
+      "id": "rev-s3",
+      "author": "Sample review",
+      "rating": 5,
+      "text": "Sample: Old-school shop, clean fades, hot towel finish. Feels like family.",
+      "source": "sample",
+      "status": "approved"
+    }
+  ],
+  "ratings": [
+    {
+      "label": "Yelp",
+      "rating": 4.7,
+      "count": 125,
+      "url": "https://www.yelp.com/biz/dinos-house-of-barbering-canoga-park"
+    },
+    {
+      "label": "Google",
+      "rating": 4.7,
+      "count": 118,
+      "url": "https://www.google.com/maps/search/?api=1&query=Dino%27s+House+of+Barbering+Canoga+Park"
+    }
+  ],
+  "team": [
+    {
+      "slug": "mike",
+      "name": "Mike",
+      "role": "Barber",
+      "bio": "Customers say Mike gives a great cut at a very fair price. A Canoga Park favorite.",
+      "specialties": [
+        "Classic cuts",
+        "Fades",
+        "Fair prices"
+      ],
+      "schedule": {
+        "mon": null,
+        "tue": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "wed": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "thu": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "fri": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "sat": {
+          "start": "08:30",
+          "end": "17:00"
+        },
+        "sun": null
+      },
+      "scheduleIsSample": true
+    },
+    {
+      "slug": "kenny",
+      "name": "Kenny",
+      "role": "Barber",
+      "bio": "Sharp fades, clean line-ups and a steady hand with the razor.",
+      "specialties": [
+        "Fades",
+        "Line-ups",
+        "Shaves"
+      ],
+      "schedule": {
+        "mon": null,
+        "tue": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "wed": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "thu": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "fri": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "sat": {
+          "start": "08:30",
+          "end": "17:00"
+        },
+        "sun": null
+      },
+      "scheduleIsSample": true
+    },
+    {
+      "slug": "matthew",
+      "name": "Matthew",
+      "role": "Barber",
+      "bio": "The go-to for kids, including babies' first haircuts. Patient and great with little ones.",
+      "specialties": [
+        "Kids' cuts",
+        "Babies' first haircut",
+        "Classic cuts"
+      ],
+      "schedule": {
+        "mon": null,
+        "tue": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "wed": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "thu": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "fri": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "sat": {
+          "start": "08:30",
+          "end": "17:00"
+        },
+        "sun": null
+      },
+      "scheduleIsSample": true
+    }
+  ],
+  "payment": {},
+  "reviewLinks": {
+    "yelp": "https://www.yelp.com/biz/dinos-house-of-barbering-canoga-park",
+    "google": "https://www.google.com/maps/search/?api=1&query=Dino%27s+House+of+Barbering+Canoga+Park"
+  },
+  "loyalty": {
+    "punchesNeeded": 10,
+    "reward": "Free cut"
+  },
+  "badges": [
+    "20+ years in Canoga Park",
+    "Cash · Zelle · Cards",
+    "Kids' & first haircuts"
+  ],
+  "defaultVariant": "b",
+  "automations": {
+    "booking-confirm": false,
+    "reminder": false,
+    "review-request": false,
+    "rebook": false
+  },
+  "sampleNotice": "Concept site prepared for Dino's House of Barbering. Prices, photos, schedules and reviews are samples, not from the shop.",
+  "published": true,
+  "showcase": true,
+  "demo": true,
+  "createdAt": "2026-12-16T05:30:00.000Z",
+  "updatedAt": "2026-12-16T05:30:00.000Z"
+}
