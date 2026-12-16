@@ -1,0 +1,17 @@
+{
+  "id": "dinos-house-of-barbering",
+  "name": "Dino's House of Barbering",
+  "niche": "Salons/Barbers",
+  "category": "Barber",
+  "area": "Canoga Park, CA",
+  "address": "7243 Owensmouth Ave, Canoga Park, CA 91303",
+  "phone": "(818) 992-9649",
+  "website": "",
+  "cashOnly": false,
+  "status": "New",
+  "notes": "First real prospect. 20+ years in Canoga Park. Yelp 4.7 (125 reviews), Google 4.7 (~118). Google lists the address as 7245 Owensmouth Ave; Yelp lists Saturday opening as 9am (Google: 8:30am), confirm both. Barbers: Mike (customers praise his very fair prices), Kenny, Matthew (kids' and babies' first cuts). Carlos mentioned in older reviews, unconfirmed, left off the site. No published prices. Takes cash, Zelle and cards. Booking is phone-only today: pitch = online booking per barber + punch card.",
+  "followUp": "",
+  "siteSlug": "dinos-house-of-barbering",
+  "createdAt": "2026-12-16T05:30:00.000Z",
+  "updatedAt": "2026-12-16T05:30:00.000Z"
+}
